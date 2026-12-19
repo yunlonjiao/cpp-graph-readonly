@@ -12,8 +12,10 @@ docker run -d --name cpp-graph -p 43210:43210 cpp-graph-readonly
 生产环境为只读：
 
 - `READ_ONLY=1`
-- `EVENT_KEYS=cp33`：免费 512MB 实例的紧凑版只加载 CP33（72,840 条）；实测 256MB V8 堆即可启动。若要恢复 6 场全量，需移除该变量并使用 2GB 内存方案。
-- `NODE_OPTIONS=--max-old-space-size=320`：限制 V8 堆以适配 Render 免费实例
+- **全量 6 场、按活动懒加载**：启动仅读元数据；首次请求某活动才流式解压其分片，LRU 只保留最近 1 场，旧活动自动回收。
+- **紧凑记录 + 外置索引**：`datasets-lite/records/*.jsonl.gz` 仅存显示/搜索所需字段；规范化搜索文本在 `search/*.jsonl.gz`；简介在 `details/*.jsonl.gz`，详情接口按请求流式筛选，不常驻全量。图谱计数使用 `meta.json` 预聚合数据，启动不遍历全量展品。
+- **实测内存**：原全量加载 heap 约1.05GB/RSS约1.44GB；紧凑惰性版最大活动 CP30 加载峰值 RSS约304–313MB，抽样12组搜索与详情与原版一致。
+- Docker CMD 使用 `--expose-gc --max-old-space-size=256 --max-semi-space-size=8 --optimize-for-size` 压低 V8 预留内存。
 - 写入 API `/api/graph/ip`、`/api/graph/alias`、`/api/graph/add`、`/api/graph/undo` 返回 HTTP 403
 - 不读取或写入 `graph-contributions.json`
 - 页面隐藏新增 IP、添加别名和撤销入口
@@ -69,9 +71,10 @@ docker run -d --name cpp-graph -p 43210:43210 cpp-graph-readonly
 - `cpp-search/graph.json`
 - `cpp-search/tags.json`
 - `cpp-search/streets.json`
-- `datasets/cp28…cp33/*_all.jsonl.gz` 与各自 `manifest.json`
+- `datasets-lite/records/*.jsonl.gz`、`datasets-lite/search/*.jsonl.gz`、`datasets-lite/details/*.jsonl.gz`、`datasets-lite/meta.json`
+- `datasets/cp28…cp33/manifest.json`
 
-为适合 GitHub 单文件限制，快照文件以 gzip 存储；`server.mjs` 会优先读取明文 `.jsonl`，不存在时自动解压 `.jsonl.gz`。内容与明文版本一致。
+构建脚本 `build_lite_deploy_assets.py` 从全量快照生成上述分片。部署运行时只读分片，不再携带旧的全量 `.jsonl.gz` 展览文件。
 
 本部署目录只包含这些运行时必需文件，不包含抓取原始页、SQLite 缓存、脚本、报告和备份。
 

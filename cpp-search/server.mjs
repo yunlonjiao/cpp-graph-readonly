@@ -1,6 +1,8 @@
 import http from 'node:http';
 import fs from 'node:fs';
 import zlib from 'node:zlib';
+import readline from 'node:readline';
+import { StringDecoder } from 'node:string_decoder';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { randomUUID } from 'node:crypto';
@@ -141,61 +143,111 @@ function resolveCover(raw) {
   return 'https://imagecdn3.allcpp.cn/upload' + (raw.startsWith('/') ? raw : '/' + raw);
 }
 
-// ---------- load event snapshots ----------
-console.time('load items');
+// ---------- lazy compact event loading (read-only deployment) ----------
+const LITE_DIR = path.resolve(process.env.LITE_DIR || path.join(ROOT, 'datasets-lite'));
+const liteMeta = JSON.parse(fs.readFileSync(path.join(LITE_DIR, 'meta.json'), 'utf8'));
+const rawIpCounts = liteMeta.rawIpCounts;
+const totalItems = Object.values(liteMeta.eventTotals).reduce((a, b) => a + b, 0);
 const items = [];
 const itemsById = new Map();
-const itemsByEvent = new Map();
-const eventMeta = [];
-
-for (const cfg of DATASET_CONFIG) {
-  const dataFile = path.resolve(ROOT, 'datasets', cfg.key, `${cfg.key}_all.jsonl`);
-  const gzFile = dataFile + '.gz';
-  if (!fs.existsSync(dataFile) && !fs.existsSync(gzFile)) {
-    console.warn(`skip ${cfg.key}: missing ${dataFile}`);
-    continue;
-  }
-  const eventItems = [];
-  const rawText = fs.existsSync(dataFile)
-    ? fs.readFileSync(dataFile, 'utf8')
-    : zlib.gunzipSync(fs.readFileSync(gzFile)).toString('utf8');
-  const rawLines = rawText.split(/\r?\n/);
-  for (const line of rawLines) {
-    if (!line.trim()) continue;
-    const it = JSON.parse(line);
-    it.eventKey = cfg.key;
-    it.eventLabel = cfg.label;
-    it.coverUrl = resolveCover(it.cover);
-    it.sourceUrl = `https://www.allcpp.cn/d/${it.id}.do`;
-    it._text = normalize([
-      it.name, it.ip, ...(it.tags || []), it.type, it.sell_status,
-      it.intro, it.circle, ...(it.authors || []), ...(it.days || []),
-      ...(it.events || []).flatMap(e => [e.event_name, e.position_name, e.position, e.circle_name])
-    ].filter(Boolean).join(' '));
-    eventItems.push(it);
-    items.push(it);
-    itemsById.set(it.id, it);
-  }
-  itemsByEvent.set(cfg.key, eventItems);
-
+const eventCache = new Map();
+const loadingEvents = new Map();
+const MAX_CACHED_EVENTS = Math.max(1, Number(process.env.MAX_CACHED_EVENTS || 1));
+const detailCache = new Map();
+const MAX_CACHED_DETAILS = Math.max(1, Number(process.env.MAX_CACHED_DETAILS || 1));
+let lastEventKey = null;
+const eventMeta = DATASET_CONFIG.map(cfg => {
   let snapshotAt = null;
   const manifestFile = path.resolve(ROOT, 'datasets', cfg.key, 'manifest.json');
   if (fs.existsSync(manifestFile)) {
     try { snapshotAt = JSON.parse(fs.readFileSync(manifestFile, 'utf8')).retrieved_at || null; } catch {}
   }
-  eventMeta.push({
-    key: cfg.key,
-    label: cfg.label,
-    upcoming: !!cfg.upcoming,
-    preliminary: !!cfg.preliminary,
-    total: eventItems.length,
-    snapshotAt,
-    days: cfg.days,
-    dayLabels: new Map(cfg.days.map(d => [d.name, d.label])),
-  });
+  return { key: cfg.key, label: cfg.label, upcoming: !!cfg.upcoming, preliminary: !!cfg.preliminary, total: liteMeta.eventTotals[cfg.key] || 0, snapshotAt, days: cfg.days || [], dayLabels: new Map((cfg.days || []).map(d => [d.name, d.label])) };
+});
+
+async function eachGzLine(file, onLine) {
+  const decoder = new StringDecoder('utf8');
+  let buffer = '';
+  for await (const chunk of fs.createReadStream(file).pipe(zlib.createGunzip())) {
+    buffer += decoder.write(chunk);
+    let at;
+    while ((at = buffer.indexOf('\n')) >= 0) {
+      const line = buffer.slice(0, at).trim();
+      buffer = buffer.slice(at + 1);
+      if (line) onLine(line);
+    }
+  }
+  buffer += decoder.end();
+  if (buffer.trim()) onLine(buffer.trim());
 }
-console.timeEnd('load items');
-console.log(`loaded ${items.length} exhibits across ${itemsByEvent.size} events, ${new Set(items.map(i => i.ip)).size} raw IP labels`);
+
+async function loadEventItems(eventKey) {
+  if (eventCache.has(eventKey)) {
+    const value = eventCache.get(eventKey);
+    eventCache.delete(eventKey); eventCache.set(eventKey, value);
+    lastEventKey = eventKey;
+    return value;
+  }
+  if (loadingEvents.has(eventKey)) return loadingEvents.get(eventKey);
+  const promise = (async () => {
+    while (eventCache.size >= MAX_CACHED_EVENTS) {
+      const oldKey = eventCache.keys().next().value;
+      for (const old of eventCache.get(oldKey) || []) itemsById.delete(old.id);
+      eventCache.delete(oldKey);
+    }
+    const cfg = DATASET_CONFIG.find(x => x.key === eventKey);
+    if (!cfg) return [];
+    console.time('load ' + eventKey);
+    const arr = [];
+    await eachGzLine(path.join(LITE_DIR, 'records', eventKey + '.jsonl.gz'), line => {
+      const it = JSON.parse(line);
+      it.eventKey = cfg.key; it.eventLabel = cfg.label;
+      arr.push(it); itemsById.set(it.id, it);
+    });
+    if (global.gc) global.gc();
+    let idx = 0;
+    await eachGzLine(path.join(LITE_DIR, 'search', eventKey + '.jsonl.gz'), line => {
+      const pair = JSON.parse(line);
+      const it = arr[idx++];
+      if (it) it._text = pair[1] || '';
+    });
+    eventCache.set(eventKey, arr); lastEventKey = eventKey;
+    if (process.env.MEM_LOG) console.log('memory before-gc', eventKey, JSON.stringify(process.memoryUsage()));
+    if (global.gc) global.gc();
+    console.timeEnd('load ' + eventKey);
+    if (process.env.MEM_LOG) console.log('memory', eventKey, JSON.stringify(process.memoryUsage()));
+    return arr;
+  })();
+  loadingEvents.set(eventKey, promise);
+  try { return await promise; } finally { loadingEvents.delete(eventKey); }
+}
+
+function loadEventDetails(eventKey) {
+  if (detailCache.has(eventKey)) {
+    const value = detailCache.get(eventKey);
+    detailCache.delete(eventKey); detailCache.set(eventKey, value);
+    return value;
+  }
+  while (detailCache.size >= MAX_CACHED_DETAILS) {
+    const oldest = detailCache.keys().next().value;
+    detailCache.delete(oldest);
+  }
+  const map = new Map();
+  const file = path.join(LITE_DIR, 'details', eventKey + '.jsonl.gz');
+  if (fs.existsSync(file)) {
+    const text = zlib.gunzipSync(fs.readFileSync(file)).toString('utf8');
+    for (const line of text.split(/\r?\n/)) {
+      if (!line.trim()) continue;
+      const pair = JSON.parse(line);
+      map.set(Number(pair[0]), pair[1] || '');
+    }
+  }
+  detailCache.set(eventKey, map);
+  if (global.gc) global.gc();
+  if (process.env.MEM_LOG) console.log('memory details', eventKey, JSON.stringify(process.memoryUsage()));
+  return map;
+}
+console.log(`lite metadata loaded: ${totalItems} exhibits across ${DATASET_CONFIG.length} events (lazy, max cached ${MAX_CACHED_EVENTS})`);
 
 // ---------- graph indexes ----------
 const typeAliases = new Map();
@@ -204,10 +256,9 @@ for (const [k, v] of Object.entries(seedGraph.typeAliases || {})) {
 }
 // Ensure every type literal present in the snapshot is selectable, even if a
 // facet type was not separately listed in the seed graph.
-for (const it of items) {
-  if (it.type && !typeAliases.has(normalize(it.type))) {
-    typeAliases.set(normalize(it.type), [it.type]);
-  }
+for (const type of liteMeta.types || []) {
+  const k = normalize(type);
+  if (type && !typeAliases.has(k)) typeAliases.set(k, [type]);
 }
 const topics = new Map();
 for (const [k, v] of Object.entries(seedGraph.topics || {})) {
@@ -291,11 +342,11 @@ function rebuildGraphIndexes() {
   }
 
   // Give every raw IP label its own group if it isn't already an alias.
-  for (const it of items) {
-    const ip = String(it.ip || '').trim();
-    if (!ip) continue;
-    const key = normalize(ip);
-    if (!aliasToGroup.has(key) && !nonIpEntityNames.has(key)) addGroup(ip, [ip]);
+  for (const ip of Object.keys(rawIpCounts)) {
+    const trimmed = String(ip || '').trim();
+    if (!trimmed) continue;
+    const key = normalize(trimmed);
+    if (!aliasToGroup.has(key) && !nonIpEntityNames.has(key)) addGroup(trimmed, [trimmed]);
   }
 
   // A parent IP can expose smaller tag aliases. Those aliases stay narrow
@@ -432,12 +483,12 @@ function nodePayload(group, counts) {
 
 function countGroups() {
   const counts = new Map();
-  for (const it of items) {
-    const ip = normalize(it.ip);
+  for (const [rawIp, n] of Object.entries(rawIpCounts)) {
+    const ip = normalize(rawIp);
     if (!ip) continue;
     const g = aliasToGroup.get(ip);
     if (!g) continue;
-    counts.set(g.canonical, (counts.get(g.canonical) || 0) + 1);
+    counts.set(g.canonical, (counts.get(g.canonical) || 0) + n);
   }
   return counts;
 }
@@ -835,10 +886,10 @@ function publicItem(it) {
   };
 }
 
-function runSearch(rawQuery, eventKey, day, page, pageSize, exact = false) {
+async function runSearch(rawQuery, eventKey, day, page, pageSize, exact = false) {
   const parsed = exact ? parseExactQuery(rawQuery) : parseQuery(rawQuery);
   const event = eventMeta.find(e => e.key === eventKey);
-  const eventItems = itemsByEvent.get(eventKey) || [];
+  const eventItems = await loadEventItems(eventKey);
   const matched = [];
   for (const it of eventItems) {
     if (itemMatches(it, parsed, day)) matched.push(it);
@@ -889,11 +940,6 @@ const introCache = new Map();
 
 async function fetchIntro(id) {
   if (introCache.has(id)) return introCache.get(id);
-  const known = itemsById.get(Number(id));
-  if (known && typeof known.intro === 'string') {
-    introCache.set(id, known.intro);
-    return known.intro;
-  }
   const url = `https://www.allcpp.cn/allcpp/djs/detail.do?doujinshiID=${encodeURIComponent(id)}`;
   try {
     const res = await fetch(url, {
@@ -908,6 +954,7 @@ async function fetchIntro(id) {
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = await res.json();
     const intro = (data?.result?.intro || '').replace(/\r/g, '').trim();
+    if (introCache.size >= 5000) introCache.delete(introCache.keys().next().value);
     introCache.set(id, intro);
     return intro;
   } catch (err) {
@@ -918,13 +965,24 @@ async function fetchIntro(id) {
 
 async function fetchIntros(ids) {
   const out = {};
+  const wanted = new Set(ids.map(Number));
+  const detailFile = lastEventKey ? path.join(LITE_DIR, 'details', lastEventKey + '.jsonl.gz') : null;
+  if (detailFile && fs.existsSync(detailFile)) {
+    await eachGzLine(detailFile, line => {
+      const pair = JSON.parse(line);
+      const id = Number(pair[0]);
+      if (wanted.has(id)) out[id] = pair[1] || '';
+    });
+  }
   const queue = [...ids];
+  // IDs found in the active event's external detail shard need no network call.
+  const missing = queue.filter(id => !Object.prototype.hasOwnProperty.call(out, Number(id)));
   const workers = [];
-  for (let i = 0; i < Math.min(6, queue.length); i++) {
+  for (let i = 0; i < Math.min(6, missing.length); i++) {
     workers.push((async () => {
-      while (queue.length) {
-        const id = queue.shift();
-        out[id] = await fetchIntro(id);
+      while (missing.length) {
+        const id = missing.shift();
+        out[Number(id)] = await fetchIntro(id);
       }
     })());
   }
@@ -938,9 +996,9 @@ function csvCell(v) {
   return /[",\r\n]/.test(s) ? '"' + s.replace(/"/g, '""') + '"' : s;
 }
 
-function buildCsv(rawQuery, eventKey, day, exact = false) {
+async function buildCsv(rawQuery, eventKey, day, exact = false) {
   const parsed = exact ? parseExactQuery(rawQuery) : parseQuery(rawQuery);
-  const eventItems = itemsByEvent.get(eventKey) || [];
+  const eventItems = await loadEventItems(eventKey);
   const matched = [];
   for (const it of eventItems) if (itemMatches(it, parsed, day)) matched.push(it);
   matched.sort((a, b) => (b.hot_count - a.hot_count) || (a.id - b.id));
@@ -1014,11 +1072,11 @@ const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
     if (url.pathname === '/api/health') {
-      return sendJson(res, 200, { ok: true, items: items.length, events: eventMeta.length });
+      return sendJson(res, 200, { ok: true, items: totalItems, events: eventMeta.length, cachedEvents: eventCache.size });
     }
     if (url.pathname === '/api/meta') {
       return sendJson(res, 200, {
-        total: items.length,
+        total: totalItems,
         events: eventMeta.map(e => ({
           key: e.key,
           label: e.label,
@@ -1091,7 +1149,7 @@ const server = http.createServer(async (req, res) => {
       if (!eventMeta.some(e => e.key === eventKey)) {
         return sendJson(res, 400, { error: 'unknown event' });
       }
-      return sendJson(res, 200, runSearch(q, eventKey, day, page, pageSize, exact));
+      return sendJson(res, 200, await runSearch(q, eventKey, day, page, pageSize, exact));
     }
     if (url.pathname === '/api/export') {
       const q = url.searchParams.get('q') || '';
@@ -1101,7 +1159,7 @@ const server = http.createServer(async (req, res) => {
       if (!eventMeta.some(e => e.key === eventKey)) {
         return sendJson(res, 400, { error: 'unknown event' });
       }
-      const body = Buffer.from(buildCsv(q, eventKey, day, exact), 'utf8');
+      const body = Buffer.from(await buildCsv(q, eventKey, day, exact), 'utf8');
       res.writeHead(200, {
         'Content-Type': 'text/csv; charset=utf-8',
         'Content-Length': body.length,
@@ -1127,5 +1185,5 @@ const server = http.createServer(async (req, res) => {
 
 server.listen(PORT, HOST, () => {
   console.log(`CPP EXHIBIT SEARCH listening on http://${HOST}:${PORT}`);
-  console.log(`datasets: ${items.length} items across ${eventMeta.length} events`);
+  console.log(`datasets: ${totalItems} items across ${eventMeta.length} events (lazy cache ${eventCache.size})`);
 });
