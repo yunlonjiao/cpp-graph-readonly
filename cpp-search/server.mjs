@@ -60,6 +60,16 @@ const DATASET_CONFIG = [
 
 const seedGraph = JSON.parse(fs.readFileSync(GRAPH_PATH, 'utf8'));
 
+// Optional compact deployment: EVENT_KEYS=cp33 loads only selected events.
+const selectedEventKeys = (process.env.EVENT_KEYS || '')
+  .split(',')
+  .map(s => s.trim())
+  .filter(Boolean);
+if (selectedEventKeys.length) {
+  const selected = DATASET_CONFIG.filter(cfg => selectedEventKeys.includes(cfg.key));
+  DATASET_CONFIG.splice(0, DATASET_CONFIG.length, ...selected);
+}
+
 // Pinyin initials for the first characters currently used by IP titles.
 // This lets Chinese and Latin titles interleave in a single A-Z order.
 const IP_INITIALS = {};

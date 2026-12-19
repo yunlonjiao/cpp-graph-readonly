@@ -3,6 +3,8 @@ FROM node:22-alpine
 WORKDIR /app
 ENV NODE_ENV=production \
     READ_ONLY=1 \
+    EVENT_KEYS=cp33 \
+    NODE_OPTIONS="--max-old-space-size=320" \
     HOST=0.0.0.0 \
     PORT=43210
 

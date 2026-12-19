@@ -12,6 +12,8 @@ docker run -d --name cpp-graph -p 43210:43210 cpp-graph-readonly
 生产环境为只读：
 
 - `READ_ONLY=1`
+- `EVENT_KEYS=cp33`：免费 512MB 实例的紧凑版只加载 CP33（72,840 条）；实测 256MB V8 堆即可启动。若要恢复 6 场全量，需移除该变量并使用 2GB 内存方案。
+- `NODE_OPTIONS=--max-old-space-size=320`：限制 V8 堆以适配 Render 免费实例
 - 写入 API `/api/graph/ip`、`/api/graph/alias`、`/api/graph/add`、`/api/graph/undo` 返回 HTTP 403
 - 不读取或写入 `graph-contributions.json`
 - 页面隐藏新增 IP、添加别名和撤销入口
