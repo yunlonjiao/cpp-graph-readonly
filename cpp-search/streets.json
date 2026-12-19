@@ -1,0 +1,3771 @@
+{
+  "generated_from": [
+    "CP33",
+    "CP32",
+    "CP31",
+    "CP30",
+    "CP29",
+    "CP28"
+  ],
+  "street_count": 263,
+  "source_note": "Extracted from CP28-CP32 exhibit names and tags; official street-list articles could not be read in full.",
+  "streets": [
+    {
+      "name": "CDPR蠢驴街道",
+      "base": "CDPR蠢驴",
+      "target_type": "题材专区",
+      "target": "同人社团",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "EC街道",
+      "base": "EC",
+      "target_type": "CP",
+      "target": "EC",
+      "ip": "神奇动物在哪里",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "FF14街道",
+      "base": "FF14",
+      "target_type": "IP",
+      "target": "最终幻想14",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "Falcom街道",
+      "base": "Falcom",
+      "target_type": "IP",
+      "target": "Falcom",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "GGAD街道",
+      "base": "GGAD",
+      "target_type": "CP",
+      "target": "GGAD",
+      "ip": "神奇动物在哪里",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "MOP街道",
+      "base": "MOP",
+      "target_type": "IP",
+      "target": "变形金刚",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "NOCTYX街道",
+      "base": "NOCTYX",
+      "target_type": "IP",
+      "target": "彩虹社",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "OC街道",
+      "base": "OC",
+      "target_type": "IP",
+      "target": "原创",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "ORV街道",
+      "base": "ORV",
+      "target_type": "IP",
+      "target": "全知读者视角",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "SD街道",
+      "base": "SD",
+      "target_type": "IP",
+      "target": "邪恶力量",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "Sonnyban街道",
+      "base": "Sonnyban",
+      "target_type": "CP",
+      "target": "Sonnyban",
+      "ip": "彩虹社",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "Switch街道",
+      "base": "Switch",
+      "target_type": "IP",
+      "target": "偶像梦幻祭",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "VD街道",
+      "base": "VD",
+      "target_type": "IP",
+      "target": "鬼泣",
+      "ip": "",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 14,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "VOCALOID街道",
+      "base": "VOCALOID",
+      "target_type": "IP",
+      "target": "VOCALOID",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "Valkyrie街道",
+      "base": "Valkyrie",
+      "target_type": "IP",
+      "target": "偶像梦幻祭",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "Vsinger街道",
+      "base": "Vsinger",
+      "target_type": "IP",
+      "target": "Vsinger",
+      "ip": "",
+      "events": [
+        "cp30",
+        "cp31",
+        "cp32"
+      ],
+      "count": 8,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "V家街道",
+      "base": "V家",
+      "target_type": "IP",
+      "target": "VOCALOID",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "Wincest街道",
+      "base": "Wincest",
+      "target_type": "CP",
+      "target": "Wincest",
+      "ip": "邪恶力量",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "ec街道",
+      "base": "ec",
+      "target_type": "CP",
+      "target": "EC",
+      "ip": "神奇动物在哪里",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "ggad街道",
+      "base": "ggad",
+      "target_type": "CP",
+      "target": "GGAD",
+      "ip": "神奇动物在哪里",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "p3双主街道",
+      "base": "p3双主",
+      "target_type": "IP",
+      "target": "女神异闻录3",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "sonnyban街道",
+      "base": "sonnyban",
+      "target_type": "CP",
+      "target": "Sonnyban",
+      "ip": "彩虹社",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "zexal街道",
+      "base": "zexal",
+      "target_type": "IP",
+      "target": "游戏王",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "一二独街道",
+      "base": "一二独",
+      "target_type": "CP",
+      "target": "一二独",
+      "ip": "催眠麦克风",
+      "events": [
+        "cp29"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "一燐街道",
+      "base": "一燐",
+      "target_type": "CP",
+      "target": "一燐",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "三舞街道",
+      "base": "三舞",
+      "target_type": "CP",
+      "target": "三舞",
+      "ip": "斗罗大陆",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "不二周助街道",
+      "base": "不二周助",
+      "target_type": "角色",
+      "target": "不二周助",
+      "ip": "网球王子",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "丹穹街道",
+      "base": "丹穹",
+      "target_type": "CP",
+      "target": "丹穹",
+      "ip": "崩坏星穹铁道",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "主明街道",
+      "base": "主明",
+      "target_type": "CP",
+      "target": "主明",
+      "ip": "女神异闻录5",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "乐正绫街道",
+      "base": "乐正绫",
+      "target_type": "角色",
+      "target": "乐正绫",
+      "ip": "Vsinger",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "云上五骁街道",
+      "base": "云上五骁",
+      "target_type": "IP",
+      "target": "原神",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "五伏街道",
+      "base": "五伏",
+      "target_type": "CP",
+      "target": "五伏",
+      "ip": "咒术回战",
+      "events": [
+        "cp28"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "五夏街道",
+      "base": "五夏",
+      "target_type": "CP",
+      "target": "五夏",
+      "ip": "咒术回战",
+      "events": [
+        "cp29",
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "五悠街道",
+      "base": "五悠",
+      "target_type": "CP",
+      "target": "五悠",
+      "ip": "咒术回战",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "人生轨迹线黄少天街道",
+      "base": "人生轨迹线黄少天",
+      "target_type": "角色",
+      "target": "黄少天",
+      "ip": "全职高手",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "今天不易宇宙街道",
+      "base": "今天不易宇宙",
+      "target_type": "IP",
+      "target": "喜人奇妙夜",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "仗助街道",
+      "base": "仗助",
+      "target_type": "角色",
+      "target": "东方仗助",
+      "ip": "JOJO的奇妙冒险",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "仙流街道",
+      "base": "仙流",
+      "target_type": "CP",
+      "target": "仙流",
+      "ip": "灌篮高手",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "仙舟邨街道",
+      "base": "仙舟邨",
+      "target_type": "IP",
+      "target": "崩坏星穹铁道",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "任天街街道",
+      "base": "任天街",
+      "target_type": "IP",
+      "target": "任天堂",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "伏虎街道",
+      "base": "伏虎",
+      "target_type": "CP",
+      "target": "伏虎",
+      "ip": "咒术回战",
+      "events": [
+        "cp30"
+      ],
+      "count": 5,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "众独街道",
+      "base": "众独",
+      "target_type": "CP",
+      "target": "众独",
+      "ip": "全知读者视角",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "伞修街道",
+      "base": "伞修",
+      "target_type": "CP",
+      "target": "伞修",
+      "ip": "全职高手",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "修帝街道",
+      "base": "修帝",
+      "target_type": "CP",
+      "target": "修帝",
+      "ip": "阴阳师",
+      "events": [
+        "cp29"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "偶像大师街道",
+      "base": "偶像大师",
+      "target_type": "IP",
+      "target": "偶像大师",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "偶像梦幻祭街道",
+      "base": "偶像梦幻祭",
+      "target_type": "IP",
+      "target": "偶像梦幻祭",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "傀暮街道",
+      "base": "傀暮",
+      "target_type": "CP",
+      "target": "傀暮",
+      "ip": "明日方舟",
+      "events": [
+        "cp32"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "傅融街道",
+      "base": "傅融",
+      "target_type": "角色",
+      "target": "傅融",
+      "ip": "代号鸢",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "光与夜之恋街道",
+      "base": "光与夜之恋",
+      "target_type": "IP",
+      "target": "光与夜之恋",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "兔赤街道",
+      "base": "兔赤",
+      "target_type": "CP",
+      "target": "兔赤",
+      "ip": "排球少年",
+      "events": [
+        "cp30"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "全知街道",
+      "base": "全知",
+      "target_type": "IP",
+      "target": "全知读者视角",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "公钟街道",
+      "base": "公钟",
+      "target_type": "CP",
+      "target": "公钟",
+      "ip": "原神",
+      "events": [
+        "cp31"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "内藤街道",
+      "base": "内藤",
+      "target_type": "IP",
+      "target": "枪神",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "冬彰街道",
+      "base": "冬彰",
+      "target_type": "CP",
+      "target": "冬彰",
+      "ip": "世界计划",
+      "events": [
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "冲神街道",
+      "base": "冲神",
+      "target_type": "CP",
+      "target": "冲神",
+      "ip": "银魂",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "凌肖街道",
+      "base": "凌肖",
+      "target_type": "角色",
+      "target": "凌肖",
+      "ip": "恋与制作人",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "凪梦抚街道",
+      "base": "凪梦抚",
+      "target_type": "IP",
+      "target": "守护甜心",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 5,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "凪玲街道",
+      "base": "凪玲",
+      "target_type": "CP",
+      "target": "凪玲",
+      "ip": "蓝色监狱",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "凯内街道",
+      "base": "凯内",
+      "target_type": "CP",
+      "target": "凯内",
+      "ip": "蓝色监狱",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "凯撒洁街道",
+      "base": "凯撒洁",
+      "target_type": "CP",
+      "target": "凯撒洁",
+      "ip": "蓝色监狱",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "利右街道",
+      "base": "利右",
+      "target_type": "IP",
+      "target": "进击的巨人",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "北涉街道",
+      "base": "北涉",
+      "target_type": "CP",
+      "target": "北涉",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "千叉街道",
+      "base": "千叉",
+      "target_type": "CP",
+      "target": "千叉",
+      "ip": "石纪元",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "千奏街道",
+      "base": "千奏",
+      "target_type": "CP",
+      "target": "千奏",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "南北组街道",
+      "base": "南北组",
+      "target_type": "CP",
+      "target": "南北组",
+      "ip": "Vsinger",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "博士街道",
+      "base": "博士",
+      "target_type": "角色",
+      "target": "博士",
+      "ip": "明日方舟",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "卡里斯马街道",
+      "base": "卡里斯马",
+      "target_type": "IP",
+      "target": "卡里斯马",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 3,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "厄敌街道",
+      "base": "厄敌",
+      "target_type": "CP",
+      "target": "厄敌",
+      "ip": "崩坏星穹铁道",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "历史同人街道",
+      "base": "历史同人",
+      "target_type": "题材专区",
+      "target": "历史同人",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "及影街道",
+      "base": "及影",
+      "target_type": "CP",
+      "target": "及影",
+      "ip": "排球少年",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "双狼街道",
+      "base": "双狼",
+      "target_type": "CP",
+      "target": "双狼组",
+      "ip": "明日方舟",
+      "events": [
+        "cp28",
+        "cp29"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "双神街道",
+      "base": "双神",
+      "target_type": "CP",
+      "target": "双神",
+      "ip": "银魂",
+      "events": [
+        "cp30"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "双龙组街道",
+      "base": "双龙组",
+      "target_type": "CP",
+      "target": "双龙组",
+      "ip": "阴阳师",
+      "events": [
+        "cp29"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "发郊街道",
+      "base": "发郊",
+      "target_type": "CP",
+      "target": "发郊",
+      "ip": "封神",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "史汪街道",
+      "base": "史汪",
+      "target_type": "CP",
+      "target": "史汪",
+      "ip": "三体",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "叶修街道",
+      "base": "叶修",
+      "target_type": "角色",
+      "target": "叶修",
+      "ip": "全职高手",
+      "events": [
+        "cp29"
+      ],
+      "count": 2,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "叶左街道",
+      "base": "叶左",
+      "target_type": "CP",
+      "target": "叶左",
+      "ip": "全职高手",
+      "events": [
+        "cp31",
+        "cp32"
+      ],
+      "count": 9,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "叶蓝街道",
+      "base": "叶蓝",
+      "target_type": "CP",
+      "target": "叶蓝",
+      "ip": "全职高手",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 6,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "叶黄街道",
+      "base": "叶黄",
+      "target_type": "CP",
+      "target": "叶黄",
+      "ip": "全职高手",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "司姆类宁街道",
+      "base": "司姆类宁",
+      "target_type": "CP",
+      "target": "司姆类宁",
+      "ip": "世界计划",
+      "events": [
+        "cp31"
+      ],
+      "count": 6,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "周叶街道",
+      "base": "周叶",
+      "target_type": "CP",
+      "target": "周叶",
+      "ip": "全职高手",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp32"
+      ],
+      "count": 21,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "周喻街道",
+      "base": "周喻",
+      "target_type": "CP",
+      "target": "周喻",
+      "ip": "全职高手",
+      "events": [
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "周江街道",
+      "base": "周江",
+      "target_type": "CP",
+      "target": "周江",
+      "ip": "全职高手",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "咎人街道",
+      "base": "咎人",
+      "target_type": "IP",
+      "target": "彩虹社",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "品尝街道",
+      "base": "品尝",
+      "target_type": "IP",
+      "target": "原创",
+      "ip": "",
+      "events": [
+        "cp30",
+        "cp32"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "哈斯HPSS街道",
+      "base": "哈斯HPSS",
+      "target_type": "IP",
+      "target": "哈利波特",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "喜美街道",
+      "base": "喜美",
+      "target_type": "CP",
+      "target": "喜美",
+      "ip": "喜羊羊与灰太狼",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "喻黄街道",
+      "base": "喻黄",
+      "target_type": "CP",
+      "target": "喻黄",
+      "ip": "全职高手",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "嘉金街道",
+      "base": "嘉金",
+      "target_type": "CP",
+      "target": "嘉金",
+      "ip": "凹凸世界",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "团执街道",
+      "base": "团执",
+      "target_type": "CP",
+      "target": "团执",
+      "ip": "原神",
+      "events": [
+        "cp32"
+      ],
+      "count": 8,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "国产喜剧街道",
+      "base": "国产喜剧",
+      "target_type": "题材专区",
+      "target": "国产喜剧",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "土冲街道",
+      "base": "土冲",
+      "target_type": "CP",
+      "target": "土冲",
+      "ip": "银魂",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "土方组街道",
+      "base": "土方组",
+      "target_type": "角色",
+      "target": "土方十四郎",
+      "ip": "银魂",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "土银街道",
+      "base": "土银",
+      "target_type": "CP",
+      "target": "土银",
+      "ip": "银魂",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp31"
+      ],
+      "count": 13,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "墨家街道",
+      "base": "墨家",
+      "target_type": "IP",
+      "target": "墨香铜臭",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "夏五街道",
+      "base": "夏五",
+      "target_type": "CP",
+      "target": "夏五",
+      "ip": "咒术回战",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "夏以昼街道",
+      "base": "夏以昼",
+      "target_type": "角色",
+      "target": "夏以昼",
+      "ip": "恋与深空",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "太中街道",
+      "base": "太中",
+      "target_type": "CP",
+      "target": "太中",
+      "ip": "文豪野犬",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp31"
+      ],
+      "count": 33,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "太芥街道",
+      "base": "太芥",
+      "target_type": "CP",
+      "target": "太芥",
+      "ip": "文豪野犬",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "守护甜心凪梦抚街道",
+      "base": "守护甜心凪梦抚",
+      "target_type": "IP",
+      "target": "守护甜心",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "安室透街道",
+      "base": "安室透",
+      "target_type": "角色",
+      "target": "安室透",
+      "ip": "名侦探柯南",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "宫城良田左位街道",
+      "base": "宫城良田左位",
+      "target_type": "角色",
+      "target": "宫城良田",
+      "ip": "灌篮高手",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "宿伏街道",
+      "base": "宿伏",
+      "target_type": "CP",
+      "target": "宿伏",
+      "ip": "咒术回战",
+      "events": [
+        "cp30"
+      ],
+      "count": 8,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "小镇街道",
+      "base": "小镇",
+      "target_type": "IP",
+      "target": "女神异闻录5",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "工藤新一街道",
+      "base": "工藤新一",
+      "target_type": "角色",
+      "target": "工藤新一",
+      "ip": "名侦探柯南",
+      "events": [
+        "cp30"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "巽露街道",
+      "base": "巽露",
+      "target_type": "CP",
+      "target": "巽露",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "希梦街道",
+      "base": "希梦",
+      "target_type": "CP",
+      "target": "希梦",
+      "ip": "奥特曼",
+      "events": [
+        "cp30"
+      ],
+      "count": 15,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "平安刀街道",
+      "base": "平安刀",
+      "target_type": "IP",
+      "target": "刀剑乱舞",
+      "ip": "",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp31"
+      ],
+      "count": 5,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "广右街道",
+      "base": "广右",
+      "target_type": "IP",
+      "target": "代号鸢",
+      "ip": "",
+      "events": [
+        "cp31",
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "广陵王街道",
+      "base": "广陵王",
+      "target_type": "角色",
+      "target": "广陵王",
+      "ip": "代号鸢",
+      "events": [
+        "cp30",
+        "cp31",
+        "cp32"
+      ],
+      "count": 21,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "广陵街道",
+      "base": "广陵",
+      "target_type": "角色",
+      "target": "广陵王",
+      "ip": "代号鸢",
+      "events": [
+        "cp30",
+        "cp31",
+        "cp32"
+      ],
+      "count": 22,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "张佳乐街道",
+      "base": "张佳乐",
+      "target_type": "角色",
+      "target": "张佳乐",
+      "ip": "全职高手",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "弹丸街道",
+      "base": "弹丸",
+      "target_type": "IP",
+      "target": "弹丸论破",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "影日街街道",
+      "base": "影日街",
+      "target_type": "CP",
+      "target": "影日",
+      "ip": "排球少年",
+      "events": [
+        "cp29",
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "恨心街道",
+      "base": "恨心",
+      "target_type": "CP",
+      "target": "恨心",
+      "ip": "金光布袋戏",
+      "events": [
+        "cp30"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "恺楚街道",
+      "base": "恺楚",
+      "target_type": "CP",
+      "target": "恺楚",
+      "ip": "龙族",
+      "events": [
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "战双街道",
+      "base": "战双",
+      "target_type": "IP",
+      "target": "战双帕弥什",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "戬沉街道",
+      "base": "戬沉",
+      "target_type": "CP",
+      "target": "戬沉",
+      "ip": "新神榜杨戬",
+      "events": [
+        "cp29",
+        "cp31",
+        "cp32"
+      ],
+      "count": 15,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "承花街道",
+      "base": "承花",
+      "target_type": "CP",
+      "target": "承花",
+      "ip": "JOJO的奇妙冒险",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "拉普兰德街道",
+      "base": "拉普兰德",
+      "target_type": "角色",
+      "target": "拉普兰德",
+      "ip": "明日方舟",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "拉特兰街道",
+      "base": "拉特兰",
+      "target_type": "IP",
+      "target": "明日方舟",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "提摩西街道",
+      "base": "提摩西",
+      "target_type": "IP",
+      "target": "DC",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "散兵街道",
+      "base": "散兵",
+      "target_type": "角色",
+      "target": "散兵",
+      "ip": "原神",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "斑琥珀街道",
+      "base": "斑琥珀",
+      "target_type": "CP",
+      "target": "斑琥珀",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "新刊宿伏街道",
+      "base": "新刊宿伏",
+      "target_type": "CP",
+      "target": "宿伏",
+      "ip": "咒术回战",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "新选组街道",
+      "base": "新选组",
+      "target_type": "IP",
+      "target": "刀剑乱舞",
+      "ip": "",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp31"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "方王街道",
+      "base": "方王",
+      "target_type": "CP",
+      "target": "方王",
+      "ip": "全职高手",
+      "events": [
+        "cp30"
+      ],
+      "count": 13,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "无期迷途街道",
+      "base": "无期迷途",
+      "target_type": "IP",
+      "target": "无期迷途",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "无限街道",
+      "base": "无限",
+      "target_type": "角色",
+      "target": "无限",
+      "ip": "罗小黑战记",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "日乙街道",
+      "base": "日乙",
+      "target_type": "题材专区",
+      "target": "日乙",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "时右街道",
+      "base": "时右",
+      "target_type": "IP",
+      "target": "时光代理人",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "星尘街道",
+      "base": "星尘",
+      "target_type": "角色",
+      "target": "星尘",
+      "ip": "VOCALOID",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "星露谷物语街道",
+      "base": "星露谷物语",
+      "target_type": "IP",
+      "target": "星露谷物语",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "最终幻想14街道",
+      "base": "最终幻想14",
+      "target_type": "IP",
+      "target": "最终幻想14",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "月山街道",
+      "base": "月山",
+      "target_type": "CP",
+      "target": "月山",
+      "ip": "排球少年",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "月莲街道",
+      "base": "月莲",
+      "target_type": "CP",
+      "target": "月莲",
+      "ip": "双子星公主",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "木苏里街道",
+      "base": "木苏里",
+      "target_type": "IP",
+      "target": "木苏里",
+      "ip": "",
+      "events": [
+        "cp31",
+        "cp32"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "术力口街道",
+      "base": "术力口",
+      "target_type": "IP",
+      "target": "VOCALOID",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "李泽言街道",
+      "base": "李泽言",
+      "target_type": "角色",
+      "target": "李泽言",
+      "ip": "恋与制作人",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "李琳街道",
+      "base": "李琳",
+      "target_type": "IP",
+      "target": "原创",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "来古街道",
+      "base": "来古",
+      "target_type": "IP",
+      "target": "物华弥新",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "极刺街道",
+      "base": "极刺",
+      "target_type": "CP",
+      "target": "极刺",
+      "ip": "明日方舟",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp31"
+      ],
+      "count": 9,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "林塞街道",
+      "base": "林塞",
+      "target_type": "CP",
+      "target": "林塞",
+      "ip": "塞尔达传说",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "枫原万叶街道",
+      "base": "枫原万叶",
+      "target_type": "角色",
+      "target": "枫原万叶",
+      "ip": "原神",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "枫散街道",
+      "base": "枫散",
+      "target_type": "CP",
+      "target": "枫散",
+      "ip": "原神",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "某某街道",
+      "base": "某某",
+      "target_type": "IP",
+      "target": "某某",
+      "ip": "",
+      "events": [
+        "cp28",
+        "cp29"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "柱左街道",
+      "base": "柱左",
+      "target_type": "IP",
+      "target": "变形金刚",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "柱斑街道",
+      "base": "柱斑",
+      "target_type": "CP",
+      "target": "柱斑",
+      "ip": "火影忍者",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "桂小太郎街道",
+      "base": "桂小太郎",
+      "target_type": "角色",
+      "target": "桂小太郎",
+      "ip": "银魂",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "棘刺街道",
+      "base": "棘刺",
+      "target_type": "角色",
+      "target": "棘刺",
+      "ip": "明日方舟",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "棘境街道",
+      "base": "棘境",
+      "target_type": "CP",
+      "target": "棘境",
+      "ip": "明日方舟",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "樱井景和街道",
+      "base": "樱井景和",
+      "target_type": "角色",
+      "target": "樱井景和",
+      "ip": "假面骑士",
+      "events": [
+        "cp30"
+      ],
+      "count": 11,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "正式街道",
+      "base": "正式",
+      "target_type": "IP",
+      "target": "第五人格",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "毛利兰街道",
+      "base": "毛利兰",
+      "target_type": "角色",
+      "target": "毛利兰",
+      "ip": "名侦探柯南",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "江晏街道",
+      "base": "江晏",
+      "target_type": "角色",
+      "target": "江晏",
+      "ip": "燕云十六声",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "沈星回街道",
+      "base": "沈星回",
+      "target_type": "角色",
+      "target": "沈星回",
+      "ip": "恋与深空",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "泉三街道",
+      "base": "泉三",
+      "target_type": "CP",
+      "target": "泉三",
+      "ip": "燕云十六声",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "泉真街道",
+      "base": "泉真",
+      "target_type": "CP",
+      "target": "泉真",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "法音街道",
+      "base": "法音",
+      "target_type": "角色",
+      "target": "法音",
+      "ip": "双子星公主",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "泛VOCALOID街道",
+      "base": "泛VOCALOID",
+      "target_type": "题材专区",
+      "target": "泛VOCALOID",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "泰罗街道",
+      "base": "泰罗",
+      "target_type": "IP",
+      "target": "奥特曼",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "泽流街道",
+      "base": "泽流",
+      "target_type": "CP",
+      "target": "泽流",
+      "ip": "灌篮高手",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "泽深街道",
+      "base": "泽深",
+      "target_type": "CP",
+      "target": "泽深",
+      "ip": "灌篮高手",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "洛天依街道",
+      "base": "洛天依",
+      "target_type": "角色",
+      "target": "洛天依",
+      "ip": "VOCALOID",
+      "events": [
+        "cp30",
+        "cp31",
+        "cp32"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "流星队街道",
+      "base": "流星队",
+      "target_type": "IP",
+      "target": "偶像梦幻祭",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "流浪者街道",
+      "base": "流浪者",
+      "target_type": "角色",
+      "target": "散兵",
+      "ip": "原神",
+      "events": [
+        "cp31",
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "海外音乐剧街道",
+      "base": "海外音乐剧",
+      "target_type": "题材专区",
+      "target": "海外音乐剧",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "淘米街道",
+      "base": "淘米",
+      "target_type": "IP",
+      "target": "淘米",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "深空街道",
+      "base": "深空",
+      "target_type": "IP",
+      "target": "恋与深空",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "火影街道",
+      "base": "火影",
+      "target_type": "IP",
+      "target": "火影忍者",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "物华弥新街道",
+      "base": "物华弥新",
+      "target_type": "IP",
+      "target": "物华弥新",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "狐牛街道",
+      "base": "狐牛",
+      "target_type": "CP",
+      "target": "狐牛",
+      "ip": "假面骑士",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "狛日街道",
+      "base": "狛日",
+      "target_type": "CP",
+      "target": "狛日",
+      "ip": "弹丸论破",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "独众街道",
+      "base": "独众",
+      "target_type": "CP",
+      "target": "独众",
+      "ip": "全知读者视角",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "狮心街道",
+      "base": "狮心",
+      "target_type": "CP",
+      "target": "狮心组",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp32"
+      ],
+      "count": 7,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "王喻街道",
+      "base": "王喻",
+      "target_type": "CP",
+      "target": "王喻",
+      "ip": "全职高手",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "王杰希街道",
+      "base": "王杰希",
+      "target_type": "角色",
+      "target": "王杰希",
+      "ip": "全职高手",
+      "events": [
+        "cp30"
+      ],
+      "count": 12,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "玛恩纳街道",
+      "base": "玛恩纳",
+      "target_type": "角色",
+      "target": "玛恩纳",
+      "ip": "明日方舟",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "瑞金街道",
+      "base": "瑞金",
+      "target_type": "CP",
+      "target": "瑞金",
+      "ip": "凹凸世界",
+      "events": [
+        "cp28",
+        "cp29"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "瓶邪街道",
+      "base": "瓶邪",
+      "target_type": "CP",
+      "target": "瓶邪",
+      "ip": "盗墓笔记",
+      "events": [
+        "cp29",
+        "cp31",
+        "cp32"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "甚五街道",
+      "base": "甚五",
+      "target_type": "CP",
+      "target": "甚五",
+      "ip": "咒术回战",
+      "events": [
+        "cp29"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "甚尔街道",
+      "base": "甚尔",
+      "target_type": "角色",
+      "target": "伏黑甚尔",
+      "ip": "咒术回战",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "甲乙街道",
+      "base": "甲乙",
+      "target_type": "CP",
+      "target": "甲乙",
+      "ip": "罗小黑战记",
+      "events": [
+        "cp32"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "电锯人街道",
+      "base": "电锯人",
+      "target_type": "IP",
+      "target": "电锯人",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "白厄街道",
+      "base": "白厄",
+      "target_type": "角色",
+      "target": "白厄",
+      "ip": "崩坏星穹铁道",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "百合街道",
+      "base": "百合",
+      "target_type": "题材专区",
+      "target": "百合",
+      "ip": "",
+      "events": [
+        "TW35"
+      ],
+      "count": 0,
+      "sources": [
+        "zone"
+      ]
+    },
+    {
+      "name": "盗墓笔记街道",
+      "base": "盗墓笔记",
+      "target_type": "IP",
+      "target": "盗墓笔记",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "盾冬街道",
+      "base": "盾冬",
+      "target_type": "CP",
+      "target": "盾冬",
+      "ip": "漫威",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp32"
+      ],
+      "count": 5,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "知妙街道",
+      "base": "知妙",
+      "target_type": "CP",
+      "target": "知妙",
+      "ip": "原神",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "祁煜街道",
+      "base": "祁煜",
+      "target_type": "角色",
+      "target": "祁煜",
+      "ip": "恋与深空",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "神奇动物在这里街道",
+      "base": "神奇动物在这里",
+      "target_type": "IP",
+      "target": "神奇动物在哪里",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "福右街道",
+      "base": "福右",
+      "target_type": "IP",
+      "target": "神探夏洛克",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "离岛组街道",
+      "base": "离岛组",
+      "target_type": "IP",
+      "target": "罗小黑战记",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "秦彻街道",
+      "base": "秦彻",
+      "target_type": "角色",
+      "target": "秦彻",
+      "ip": "恋与深空",
+      "events": [
+        "cp31",
+        "cp32"
+      ],
+      "count": 19,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "程光街道",
+      "base": "程光",
+      "target_type": "CP",
+      "target": "程光",
+      "ip": "时光代理人",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 7,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "笛花街道",
+      "base": "笛花",
+      "target_type": "CP",
+      "target": "笛花",
+      "ip": "莲花楼",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "策瑜街道",
+      "base": "策瑜",
+      "target_type": "CP",
+      "target": "策瑜",
+      "ip": "三国",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "米英街道",
+      "base": "米英",
+      "target_type": "CP",
+      "target": "米英",
+      "ip": "黑塔利亚",
+      "events": [
+        "cp30",
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "类司街道",
+      "base": "类司",
+      "target_type": "CP",
+      "target": "类司",
+      "ip": "世界计划",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "糸师骨街道",
+      "base": "糸师骨",
+      "target_type": "IP",
+      "target": "蓝色监狱",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "纳厄街道",
+      "base": "纳厄",
+      "target_type": "IP",
+      "target": "崩坏星穹铁道",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "纸媒街道",
+      "base": "纸媒",
+      "target_type": "IP",
+      "target": "偷星九月天",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "绝区零街道",
+      "base": "绝区零",
+      "target_type": "IP",
+      "target": "绝区零",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "罗夏街道",
+      "base": "罗夏",
+      "target_type": "角色",
+      "target": "罗夏",
+      "ip": "时空中的绘旅人",
+      "events": [
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "罗小黑战记街道",
+      "base": "罗小黑战记",
+      "target_type": "IP",
+      "target": "罗小黑战记",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "罗小黑街道",
+      "base": "罗小黑",
+      "target_type": "IP",
+      "target": "罗小黑战记",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "罗瑟罗街道",
+      "base": "罗瑟罗",
+      "target_type": "IP",
+      "target": "无期迷途",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "美星街道",
+      "base": "美星",
+      "target_type": "角色",
+      "target": "美星",
+      "ip": "星学院",
+      "events": [
+        "cp32"
+      ],
+      "count": 3,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "能天使街道",
+      "base": "能天使",
+      "target_type": "角色",
+      "target": "能天使",
+      "ip": "明日方舟",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "舟bg街道",
+      "base": "舟bg",
+      "target_type": "IP",
+      "target": "明日方舟",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "舟浮梅街道",
+      "base": "舟浮梅",
+      "target_type": "CP",
+      "target": "舟浮梅",
+      "ip": "明日方舟",
+      "events": [
+        "cp29"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "舟精干街道",
+      "base": "舟精干",
+      "target_type": "IP",
+      "target": "明日方舟",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "艾利街道",
+      "base": "艾利",
+      "target_type": "IP",
+      "target": "进击的巨人",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "芥敦街道",
+      "base": "芥敦",
+      "target_type": "CP",
+      "target": "芥敦",
+      "ip": "文豪野犬",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "苏沐橙街道",
+      "base": "苏沐橙",
+      "target_type": "角色",
+      "target": "苏沐橙",
+      "ip": "全职高手",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "英纺街道",
+      "base": "英纺",
+      "target_type": "CP",
+      "target": "英纺",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp31"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "茸米街道",
+      "base": "茸米",
+      "target_type": "CP",
+      "target": "茸米",
+      "ip": "JOJO的奇妙冒险",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "莲音街道",
+      "base": "莲音",
+      "target_type": "角色",
+      "target": "莲音",
+      "ip": "双子星公主",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "蔚蓝档案街道",
+      "base": "蔚蓝档案",
+      "target_type": "IP",
+      "target": "蔚蓝档案",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "薰嗣街道",
+      "base": "薰嗣",
+      "target_type": "CP",
+      "target": "薰嗣",
+      "ip": "新世纪福音战士",
+      "events": [
+        "cp30",
+        "cp31",
+        "cp32"
+      ],
+      "count": 5,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "藕饼街道",
+      "base": "藕饼",
+      "target_type": "CP",
+      "target": "藕饼",
+      "ip": "哪吒之魔童闹海",
+      "events": [
+        "cp31"
+      ],
+      "count": 5,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "藤千街道",
+      "base": "藤千",
+      "target_type": "CP",
+      "target": "藤千",
+      "ip": "失忆投捕",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "虎伏街道",
+      "base": "虎伏",
+      "target_type": "CP",
+      "target": "虎伏",
+      "ip": "咒术回战",
+      "events": [
+        "cp28"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "虹七街道",
+      "base": "虹七",
+      "target_type": "IP",
+      "target": "虹猫蓝兔七侠传",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "蜂乐街道",
+      "base": "蜂乐",
+      "target_type": "角色",
+      "target": "蜂乐回",
+      "ip": "蓝色监狱",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "表演部合奏廣場街道",
+      "base": "表演部合奏廣場",
+      "target_type": "IP",
+      "target": "偶像梦幻祭",
+      "ip": "",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "袁基街道",
+      "base": "袁基",
+      "target_type": "角色",
+      "target": "袁基",
+      "ip": "代号鸢",
+      "events": [
+        "cp31"
+      ],
+      "count": 5,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "言和街道",
+      "base": "言和",
+      "target_type": "角色",
+      "target": "言和",
+      "ip": "Vsinger",
+      "events": [
+        "cp30",
+        "cp31",
+        "cp32"
+      ],
+      "count": 6,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "路辰街道",
+      "base": "路辰",
+      "target_type": "角色",
+      "target": "路辰",
+      "ip": "时空中的绘旅人",
+      "events": [
+        "cp32"
+      ],
+      "count": 14,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "边狱巴士街道",
+      "base": "边狱巴士",
+      "target_type": "IP",
+      "target": "边狱巴士",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "迷宫饭街道",
+      "base": "迷宫饭",
+      "target_type": "IP",
+      "target": "迷宫饭",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "酒兴依旧双狼街道",
+      "base": "酒兴依旧双狼",
+      "target_type": "IP",
+      "target": "明日方舟",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "酒茨街道",
+      "base": "酒茨",
+      "target_type": "CP",
+      "target": "酒茨",
+      "ip": "阴阳师",
+      "events": [
+        "cp28",
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "重返未来1999街道",
+      "base": "重返未来1999",
+      "target_type": "IP",
+      "target": "重返未来1999",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "银右街道",
+      "base": "银右",
+      "target_type": "IP",
+      "target": "银魂",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "银桂街道",
+      "base": "银桂",
+      "target_type": "CP",
+      "target": "银桂",
+      "ip": "银魂",
+      "events": [
+        "cp30"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "银高街道",
+      "base": "银高",
+      "target_type": "CP",
+      "target": "银高",
+      "ip": "银魂",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "限右街道",
+      "base": "限右",
+      "target_type": "IP",
+      "target": "罗小黑战记",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 4,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "雄狮街道",
+      "base": "雄狮",
+      "target_type": "IP",
+      "target": "雄狮少年",
+      "ip": "",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "零晃街道",
+      "base": "零晃",
+      "target_type": "CP",
+      "target": "零晃",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp29",
+        "cp30",
+        "cp31"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "雷安街道",
+      "base": "雷安",
+      "target_type": "CP",
+      "target": "雷安",
+      "ip": "凹凸世界",
+      "events": [
+        "cp29"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "雷泉街道",
+      "base": "雷泉",
+      "target_type": "CP",
+      "target": "雷泉",
+      "ip": "偶像梦幻祭",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "霓虹街道",
+      "base": "霓虹",
+      "target_type": "IP",
+      "target": "原创",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "露中街道",
+      "base": "露中",
+      "target_type": "CP",
+      "target": "露中",
+      "ip": "黑塔利亚",
+      "events": [
+        "cp30"
+      ],
+      "count": 3,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "青也街道",
+      "base": "青也",
+      "target_type": "CP",
+      "target": "青也",
+      "ip": "一人之下",
+      "events": [
+        "cp32"
+      ],
+      "count": 35,
+      "sources": [
+        "name",
+        "tag"
+      ]
+    },
+    {
+      "name": "颂键街道",
+      "base": "颂键",
+      "target_type": "IP",
+      "target": "明日方舟",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "风息右街道",
+      "base": "风息右",
+      "target_type": "IP",
+      "target": "罗小黑战记",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "飒漫画街道",
+      "base": "飒漫画",
+      "target_type": "IP",
+      "target": "飒漫画",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "骑火街道",
+      "base": "骑火",
+      "target_type": "CP",
+      "target": "骑火",
+      "ip": "第五人格",
+      "events": [
+        "cp32"
+      ],
+      "count": 2,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "高银街道",
+      "base": "高银",
+      "target_type": "CP",
+      "target": "高银",
+      "ip": "银魂",
+      "events": [
+        "cp29",
+        "cp31"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "魈空街道",
+      "base": "魈空",
+      "target_type": "CP",
+      "target": "魈空",
+      "ip": "原神",
+      "events": [
+        "cp30"
+      ],
+      "count": 8,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "鸣潮街道",
+      "base": "鸣潮",
+      "target_type": "IP",
+      "target": "鸣潮",
+      "ip": "",
+      "events": [
+        "cp32"
+      ],
+      "count": 5,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "黄少天双日街道",
+      "base": "黄少天双日",
+      "target_type": "角色",
+      "target": "黄少天",
+      "ip": "全职高手",
+      "events": [
+        "cp31"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "黄少天街道",
+      "base": "黄少天",
+      "target_type": "角色",
+      "target": "黄少天",
+      "ip": "全职高手",
+      "events": [
+        "cp30",
+        "cp31",
+        "cp32"
+      ],
+      "count": 11,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "黑月街道",
+      "base": "黑月",
+      "target_type": "CP",
+      "target": "黑月",
+      "ip": "排球少年",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "黑研街道",
+      "base": "黑研",
+      "target_type": "CP",
+      "target": "黑研",
+      "ip": "排球少年",
+      "events": [
+        "cp30"
+      ],
+      "count": 4,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "黑花街道",
+      "base": "黑花",
+      "target_type": "CP",
+      "target": "黑花",
+      "ip": "盗墓笔记",
+      "events": [
+        "cp32"
+      ],
+      "count": 1,
+      "sources": [
+        "intro"
+      ]
+    },
+    {
+      "name": "龙女依街道",
+      "base": "龙女依",
+      "target_type": "IP",
+      "target": "Vsinger",
+      "ip": "",
+      "events": [
+        "cp30"
+      ],
+      "count": 1,
+      "sources": [
+        "name"
+      ]
+    },
+    {
+      "name": "星陈街道",
+      "base": "星陈",
+      "target_type": "CP",
+      "target": "星陈",
+      "ip": "",
+      "events": [
+        "cp33"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "罗德岛星陈街道",
+      "base": "罗德岛星陈",
+      "target_type": "CP",
+      "target": "星陈",
+      "ip": "",
+      "events": [
+        "cp33"
+      ],
+      "count": 6,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "世界计划-mzen街道",
+      "base": "世界计划-mzen",
+      "target_type": "CP",
+      "target": "mzen",
+      "ip": "",
+      "events": [
+        "cp33"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "蒙克街道",
+      "base": "蒙克",
+      "target_type": "角色",
+      "target": "蒙克",
+      "ip": "诡秘之主",
+      "events": [
+        "cp33"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    },
+    {
+      "name": "西木子街道",
+      "base": "西木子",
+      "target_type": "角色",
+      "target": "西木子",
+      "ip": "罗小黑战记",
+      "events": [
+        "cp33"
+      ],
+      "count": 1,
+      "sources": [
+        "tag"
+      ]
+    }
+  ],
+  "cp33_incremental_note": "CP33街道标签增量：仅合入目标可验证的5条（CP:星陈/罗德岛星陈/mzen；角色:蒙克/西木子）；其余未解析候选保留待核，不覆盖旧258街道。"
+}

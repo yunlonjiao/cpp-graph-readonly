@@ -1,0 +1,121 @@
+{
+  "source": "AllCPP public search API",
+  "event": "CP32",
+  "event_days": [
+    "CP32-一期",
+    "CP32-二期"
+  ],
+  "retrieved_at": "2026-12-18T02:12:40.749282+00:00",
+  "total_unique_items": 91304,
+  "raw_partition_total_sum": 95681,
+  "dedupe_removed": 4377,
+  "train_items": 64196,
+  "test_items": 27108,
+  "test_ratio": 0.2969,
+  "split": "exhibit-level, stratified by themeAlias/IP; fixed seed",
+  "split_unit": "exhibit",
+  "seed": 20261218,
+  "unique_ip_all": 3906,
+  "unique_ip_train": 3906,
+  "unique_ip_test": 2112,
+  "ip_only_in_test": 0,
+  "types": [
+    [
+      "卡片",
+      19887
+    ],
+    [
+      "亚克力",
+      16977
+    ],
+    [
+      "其他",
+      14592
+    ],
+    [
+      "小说",
+      9790
+    ],
+    [
+      "徽章",
+      8562
+    ],
+    [
+      "图集",
+      6516
+    ],
+    [
+      "漫画",
+      6076
+    ],
+    [
+      "色纸",
+      4176
+    ],
+    [
+      "图文志",
+      1631
+    ],
+    [
+      "其他作品集",
+      992
+    ],
+    [
+      "纸胶带",
+      856
+    ],
+    [
+      "海报集",
+      710
+    ],
+    [
+      "GAME",
+      208
+    ],
+    [
+      "音乐",
+      200
+    ],
+    [
+      "手办",
+      106
+    ],
+    [
+      "COS",
+      25
+    ]
+  ],
+  "days": [
+    [
+      "CP32-一期",
+      48186
+    ],
+    [
+      "CP32-二期",
+      43118
+    ]
+  ],
+  "fields": [
+    "id",
+    "name",
+    "ip",
+    "tags",
+    "type",
+    "sell_status",
+    "sell_status_code",
+    "days",
+    "events",
+    "circle",
+    "authors",
+    "hot_count",
+    "cover",
+    "source"
+  ],
+  "limitations": [
+    "intro not fetched yet",
+    "character/CP labels not separated from combined tag string yet",
+    "street name mapping not attached yet",
+    "same IP can appear in both train and test; this is an exhibit-level retrieval split, not a held-out-IP split",
+    "items with no public API record are not included"
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "source": "AllCPP public search API",
+  "event": "CP31",
+  "event_key": "cp31",
+  "event_main_id": 4670,
+  "event_days": [
+    "CP31-D1",
+    "CP31-D2"
+  ],
+  "day_event_ids": {
+    "CP31-D1": 5137,
+    "CP31-D2": 5138
+  },
+  "retrieved_at": "2026-12-18T02:47:07.807570+00:00",
+  "total_unique_items": 80481,
+  "raw_partition_total_sum": 146329,
+  "dedupe_removed": 65848,
+  "fields": [
+    "id",
+    "name",
+    "ip",
+    "tags",
+    "type",
+    "sell_status",
+    "sell_status_code",
+    "days",
+    "events",
+    "circle",
+    "authors",
+    "hot_count",
+    "cover",
+    "source",
+    "event_key",
+    "event_label"
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "source": "AllCPP public search API (getDoujinshiList global capped slices: hottest pages1-250 + newest pages1-250, filtered by eventList CP33)",
+  "event": "CP33",
+  "event_main_id": 7454,
+  "event_id": 8244,
+  "event_days": [],
+  "retrieved_at": "2026-12-19T09:09:38Z",
+  "total_unique_items": 72840,
+  "raw_captured": 72840,
+  "is_partial": true,
+  "coverage_note": "2026-12-19 17:09:38 +08 incremental newest refresh added 131 new CP33 items; total 72840; still historical capped partition partial.",
+  "capture_windows": [
+    {
+      "slice": "hottest orderbyid=1 global pages1-250",
+      "captured_at": "2026-12-19T06:20:19Z",
+      "cp33_unique": 9313
+    },
+    {
+      "slice": "newest orderbyid=0 global pages1-250",
+      "captured_at": "2026-12-19T06:52:12Z",
+      "cp33_unique": 6019
+    },
+    {
+      "slice": "small types 39,40,45,48 full listings orderbyid=0",
+      "captured_at": "2026-12-19T06:55:07Z",
+      "cp33_unique": 599
+    },
+    {
+      "slice": "complete non-capped partitions typeid=44,50,51,52 all statuses orderbyid=0",
+      "captured_at": "2026-12-19T07:00:16Z",
+      "cp33_unique": 5389,
+      "new_unique": 4570
+    },
+    {
+      "slice": "capped newest orderbyid=0 partitions type54 s3/4, type53 s0/3/4, type49 s0/2/3/4 pages1-250 (2250 pages)",
+      "captured_at": "2026-12-19T07:08:25Z",
+      "cp33_unique": 17544,
+      "new_unique": 15310
+    },
+    {
+      "slice": "capped newest orderbyid=0 partitions B: type37 s1/3/4, type38 s3/4, type43 s0/2, type46 s3 pages1-250 (2000 pages)",
+      "captured_at": "2026-12-19T07:15:45Z",
+      "cp33_unique": 22045,
+      "new_unique": 17682
+    },
+    {
+      "slice": "capped newest orderbyid=0 partitions C: type36 s3/4, type43 s3/4, type46 s0/1/2/4 pages1-250 (2000 pages)",
+      "captured_at": "2026-12-19T15:23:14+0800",
+      "cp33_unique": 25908,
+      "new_unique": 19700
+    },
+    {
+      "slice": "incremental newest orderbyid=0 global pages1-250 refresh",
+      "captured_at": "2026-12-19T17:09:38+0800",
+      "cp33_unique": 5983,
+      "new_unique": 131
+    }
+  ],
+  "types": [
+    [
+      "卡片",
+      11293
+    ],
+    [
+      "其他",
+      10429
+    ],
+    [
+      "漫画",
+      10133
+    ],
+    [
+      "小说",
+      9831
+    ],
+    [
+      "亚克力",
+      9295
+    ],
+    [
+      "图集",
+      7534
+    ],
+    [
+      "徽章",
+      4920
+    ],
+    [
+      "色纸",
+      3411
+    ],
+    [
+      "图文志",
+      2592
+    ],
+    [
+      "其他作品集",
+      1239
+    ],
+    [
+      "纸胶带",
+      791
+    ],
+    [
+      "海报集",
+      773
+    ],
+    [
+      "GAME",
+      248
+    ],
+    [
+      "音乐",
+      229
+    ],
+    [
+      "手办",
+      109
+    ],
+    [
+      "COS",
+      13
+    ]
+  ],
+  "sell_statuses": [
+    [
+      "仅供现场",
+      34806
+    ],
+    [
+      "策划中",
+      31455
+    ],
+    [
+      "余量发放",
+      4785
+    ],
+    [
+      "线上预约",
+      1393
+    ],
+    [
+      "准备再刷",
+      320
+    ],
+    [
+      "已告罄",
+      81
+    ]
+  ],
+  "fields_note": "intro 未写入，按需从 AllCPP detail 延迟读取；author_details 仅姓名/ID，无头像。",
+  "enrichment": {
+    "intros_filled": 72822,
+    "author_faces": 76467,
+    "author_total": 78011,
+    "circle_logos": 41688,
+    "circle_total": 72840,
+    "note": "缓存回填+网络补全作者/社团档案；2026-12-19 17:09增量刷新新增131展品，新增简介131条全成功；头像/logo为空多因源档案无字段。",
+    "intro_network_attempted": 67574,
+    "intro_network_filled": 67420,
+    "intro_network_errors": 20,
+    "intro_note": "最终72822/72840简介（99.975%）；2026-12-19 17:09刷新后新增131条全部补齐简介；仅18条源无可用intro字段（重试仍无）。",
+    "intros_cache": 5402,
+    "refresh_1709_note": "新增131条CP33展品（72709→72840），作者条目78011、头像76467、logo41688；新展品简介全部成功131/131。"
+  }
+}
